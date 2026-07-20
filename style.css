@@ -1,0 +1,204 @@
+/* --- RESET --- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ============================================================
+   =======================   MENU   ============================
+   ============================================================ */
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.menu-logo {
+    width: 140px;
+    margin-bottom: 10px;
+}
+
+.menu-header h1 {
+    color: #1f3c88;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.menu-accueil {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.menu-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    border: 2px solid #1f3c88;
+    border-radius: 10px;
+    color: #d62828;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    background: white;
+}
+
+/* ============================================================
+   ==================   ORGANIGRAMME (PC)   ====================
+   ============================================================ */
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    width: 140px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #1f3c88;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.retour {
+    color: #d62828;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.org {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Boutons Alfortville / Noisy */
+.level {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.node {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    border: 2px solid #1f3c88;
+    width: 240px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+.node h2 {
+    margin: 0 0 10px;
+    color: #1f3c88;
+}
+
+.toggle {
+    margin-top: 12px;
+    background: #1f3c88;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Conteneur des cartes */
+.details {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Cartes */
+.scroll {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    border: 2px solid #d62828;
+    width: 240px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    overflow: hidden;
+}
+
+.card h4 {
+    font-size: 20px;
+    margin: 0 0 10px;
+    color: #1f3c88;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0 0 5px;
+    word-wrap: break-word;
+}
+
+/* ============================================================
+   ==================   MODE MOBILE (HORIZONTAL)   =============
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 10px;
+    }
+
+    /* On garde les boutons Alfortville / Noisy visibles */
+    .level {
+        display: flex !important;
+    }
+
+    .toggle {
+        display: block !important;
+    }
+
+    /* Quand les organigrammes sont ouverts → horizontal forcé */
+    .scroll {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 20px !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        white-space: nowrap !important;
+        padding: 10px 0 !important;
+        width: 100% !important;
+    }
+
+    /* Les cartes ne doivent JAMAIS passer en vertical */
+    .card {
+        min-width: 260px !important;
+        max-width: 260px !important;
+        flex-shrink: 0 !important;
+        overflow: hidden !important;
+        word-wrap: break-word !important;
+    }
+}
